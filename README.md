@@ -41,3 +41,16 @@ docker run -p 3000:3000 codealpha-cicd-app
 ```text
 http://localhost:3000
 ```
+# CodeAlpha CI/CD Pipeline Project
+
+A Node.js app deployed automatically using Azure DevOps CI/CD pipeline.
+
+## Tech Stack
+- Node.js
+- Docker
+- Azure Container Registry
+- Azure App Service
+- Azure DevOps Pipelines
+
+## Live App
+https://codealpha-webapp-2026.azurewebsites.net
